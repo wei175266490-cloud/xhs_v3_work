@@ -1,0 +1,20 @@
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs / cache
+*.log
+
+# DB / local
+*.db
+
+# IDE
+.idea/
